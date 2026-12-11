@@ -20,6 +20,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "experiments": {
+      "baseUrl": "/iwamad-mobile"
+    },
+    
+    "plugins": [
+      "expo-status-bar",
+      ["expo-router", {
+        "asyncRoutes": { "web": true, "default": "development" }
+      }]
+    ]
   }
 }
